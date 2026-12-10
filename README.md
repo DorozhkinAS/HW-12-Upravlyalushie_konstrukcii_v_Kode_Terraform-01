@@ -36,7 +36,7 @@ https://github.com/DorozhkinAS/HW-12-Upravlyalushie_konstrukcii_v_Kode_Terraform
 
 ## Ответ:
 
-<img width="1920" height="1080" alt="Снимок экрана (1690)" src="https://github.com/user-attachments/assets/b30d19f5-1b05-48da-aa44-d074fa372aae" />
+<img width="1424" height="434" alt="3 — копия" src="https://github.com/user-attachments/assets/db55caa2-b3e6-42fa-bedb-57dfbeb1bda3" />
 
 ### Ссылка: 
 
