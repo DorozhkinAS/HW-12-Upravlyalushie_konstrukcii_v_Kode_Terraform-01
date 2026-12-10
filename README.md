@@ -1,0 +1,1 @@
+# HW-12-Upravlyalushie_konstrukcii_v_Kode_Terraform-01
