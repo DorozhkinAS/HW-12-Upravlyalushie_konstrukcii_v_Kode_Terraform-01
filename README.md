@@ -64,7 +64,8 @@ storage ansible_host=<внешний ip-адрес> fqdn=<полное доме�
 
 ## Ответ:
 
-<img width="1920" height="1080" alt="Снимок экрана (1691)" src="https://github.com/user-attachments/assets/79919e78-4ef9-4e47-9fa9-a85262b0390c" />
+<img width="869" height="267" alt="4 — копия" src="https://github.com/user-attachments/assets/00b9016f-6591-4974-8658-04149b3b5831" />
+
 
 ### Ссылка: 
 
