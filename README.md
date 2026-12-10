@@ -8,7 +8,7 @@
 
 ## Ответ:
 
-<img width="1920" height="1080" alt="Снимок экрана (1688)" src="https://github.com/user-attachments/assets/fd41435c-d38c-4d54-996e-11472caab70f" />
+<img width="882" height="611" alt="1 — копия" src="https://github.com/user-attachments/assets/038c45a6-217a-4314-9e95-4beb96de8279" />
 
 ## Задание 2
 
@@ -24,7 +24,7 @@ variable "each_vm" {
 
 ## Ответ:
 
-<img width="1920" height="1080" alt="Снимок экрана (1689)" src="https://github.com/user-attachments/assets/47ebb74f-64ed-4f94-90ec-7231cdc1e25b" />
+<img width="1682" height="558" alt="2 — копия" src="https://github.com/user-attachments/assets/d5b4fa76-a5f0-4f94-9b7d-7bf165e4b2f0" />
 
 ### Ссылка: 
 https://github.com/DorozhkinAS/HW-12-Upravlyalushie_konstrukcii_v_Kode_Terraform-01/tree/main/Задание_2
